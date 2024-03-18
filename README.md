@@ -1,4 +1,4 @@
-<h1 align="center">Hi There 👋, I'm Omar</h1>
+<h1 align="center">Hi There!</h1>
 <h3 align="center">I like coding but coding doesn't like me.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=the-sad-zewalian&label=Profile%20views&color=0e75b6&style=flat" alt="the-sad-zewalian" /> </p>
